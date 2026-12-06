@@ -1357,7 +1357,7 @@ case 8:return"900"}return""},
 btx(a,b){var s
 switch(a){case B.bD:return"left"
 case B.e7:return"right"
-case B.A:return"center"
+case B.z:return"center"
 case B.iU:return"justify"
 case B.lx:switch(b.a){case 1:s="end"
 break
@@ -17737,7 +17737,7 @@ b7K(a,b){var s,r,q,p,o,n,m,l,k,j,i,h,g=null
 $label0$0:{s=0
 if(B.bD===a)break $label0$0
 if(B.e7===a){s=1
-break $label0$0}if(B.A===a){s=0.5
+break $label0$0}if(B.z===a){s=0.5
 break $label0$0}r=B.aL===a
 q=r
 p=!q
@@ -43214,7 +43214,7 @@ for(s=a.b,r=s.a,s=s.b,q=this.c,p=r,o=0;p<s;++p){n=q[p].d
 o+=n.c-n.a}a.c=b-((a.a&1)===0?q[r].d.a:q[s-1].d.a)
 return o},
 aHi(a){var s,r,q,p,o,n,m,l,k,j=this.a.a,i=j.aGi()
-for(s=this.e,r=s.length,j=j.c,q=i===B.A,p=i===B.e7,o=i===B.iU,n=0;n<s.length;s.length===r||(0,A.G)(s),++n){m=s[n]
+for(s=this.e,r=s.length,j=j.c,q=i===B.z,p=i===B.e7,o=i===B.iU,n=0;n<s.length;s.length===r||(0,A.G)(s),++n){m=s[n]
 l=m.r
 k=a-(l.c-l.a)
 if(k<=0)return
@@ -105936,7 +105936,7 @@ o=p.f
 o.d=p.d
 s=p.c
 r=p.b
-q=o.ep(s*(r!==B.z?B.oo[r.a]:0))
+q=o.ep(s*(r!==B.A?B.oo[r.a]:0))
 switch(r.a){case 1:return p.e=new A.mZ(new Uint8Array(A.bH(q.ep(s).d3())))
 case 2:return p.e=new A.v7(s===0?"":q.eq(s-1))
 case 7:return p.e=new A.mZ(new Uint8Array(A.bH(q.ep(s).d3())))
@@ -115629,7 +115629,7 @@ case 2:return A.q(o.at(-1),r)}})
 return A.t($async$n0,r)},
 P(a){var s=null,r=this.e
 if(r==null)return B.Fy
-return A.hy(s,s,A.bQ(new A.al(B.np,A.b0(A.b([B.QW,B.bL,A.Z(r,s,s,s,s,s,B.A,s),B.bU,A.cx(B.aiZ,new A.aAG(a),s)],t.p),B.k,s,B.j,B.G),s),s,s,s),s,s)}}
+return A.hy(s,s,A.bQ(new A.al(B.np,A.b0(A.b([B.QW,B.bL,A.Z(r,s,s,s,s,s,B.z,s),B.bU,A.cx(B.aiZ,new A.aAG(a),s)],t.p),B.k,s,B.j,B.G),s),s,s,s),s,s)}}
 A.aAD.prototype={
 $1(a){return!1},
 $S:83}
@@ -116048,7 +116048,7 @@ if(j.gzU())l=j.fx||j.fy
 else l=!1
 B.c.L(n,A.b([A.cx(B.akc,l?j.gaiD():i,m),B.bL,new A.dy(j.x.r,new A.aHl(j,a),i,i,q)],p))}if(!j.cy)B.c.L(n,A.b([B.lu,j.aiL(),B.ae],p))
 q=j.r
-if(q.length!==0)B.c.L(n,A.b([B.ae,A.Z(q,i,i,i,i,B.ag9,B.A,i),B.iR],p))
+if(q.length!==0)B.c.L(n,A.b([B.ae,A.Z(q,i,i,i,i,B.ag9,B.z,i),B.iR],p))
 s=A.b([A.hy(s,i,A.b0(A.b([o,B.q1,A.bm(A.m6(A.bQ(A.b0(n,B.k,i,B.j,B.n),i,i,i),i,i,B.ag),1)],p),B.k,i,B.j,B.n),i,i)],p)
 if(j.cx||j.Q)s.push(A.wf(0,A.y4(!0,new A.fx(B.aa,A.bQ(A.bfF(i,B.f,i,i,i,i,i,i,i,i),i,i,i),i))))
 return A.nl(r,A.eO(B.bo,s,B.t,B.aS,i),t.z)}}
@@ -116393,7 +116393,7 @@ $1(a){return!1},
 $S:83}
 A.aHi.prototype={
 $1(a){var s=null
-return A.b4s(B.x,A.Z(B.T.h(0,a).b,s,s,s,s,s,B.A,s),a,t.N)},
+return A.b4s(B.x,A.Z(B.T.h(0,a).b,s,s,s,s,s,B.z,s),a,t.N)},
 $S:619}
 A.aHj.prototype={
 $1(a){var s=this.a
@@ -116928,7 +116928,7 @@ $0(){A.aK(this.a,!1).b7(null)
 return null},
 $S:0}
 A.azw.prototype={
-$1(a){var s=null,r=A.Z(this.b,s,s,s,s,B.Hd,B.A,s)
+$1(a){var s=null,r=A.Z(this.b,s,s,s,s,B.Hd,B.z,s)
 return A.dX(A.b([A.bW(B.Hr,new A.azv(this.a),s)],t.p),B.aF,s,r,s,s,s)},
 $S:12}
 A.azv.prototype={
@@ -116952,8 +116952,8 @@ p=!p.ch&&r.c.h(0,q)===1?p.Mq():A.b([],t.t)
 return A.K(["nome",r.b,"habilidade",o,"status",n,"setor_campo",m,"mensalista",s,"dias_mensalista",p,"ordem_presenca",1],t.N,t.z)},
 $S:629}
 A.azA.prototype={
-$1(a){var s=null,r=this.b,q=A.Z(B.e.n(r.toLowerCase(),"duplic")?"Nome duplicado":"Erro ao salvar",s,s,s,s,B.hc,B.A,s)
-r=A.Z(r,s,s,s,s,s,B.A,s)
+$1(a){var s=null,r=this.b,q=A.Z(B.e.n(r.toLowerCase(),"duplic")?"Nome duplicado":"Erro ao salvar",s,s,s,s,B.hc,B.z,s)
+r=A.Z(r,s,s,s,s,s,B.z,s)
 return A.dX(A.b([A.bW(B.aj_,new A.azx(this.a),s)],t.p),B.aF,s,r,s,s,q)},
 $S:12}
 A.azx.prototype={
@@ -118384,7 +118384,7 @@ A.aJO.prototype={
 $1(a){return new A.kU(new A.aJN(this.a),null)},
 $S:75}
 A.aJN.prototype={
-$2(a,b){var s=null,r=A.bU(14),q=A.ag(166,B.f.t()>>>16&255,B.f.t()>>>8&255,B.f.t()&255),p=t.p,o=this.a,n=A.b0(A.b([B.ajQ,B.aJ,A.aJ(A.b([A.b9(s,B.qn,B.o,s,s,B.mu,s,s,s,s,B.nm,s,s,s),A.rY(A.b9(s,B.od,B.o,s,s,B.mt,s,48,s,s,s,s,s,48),B.p6)],p),B.k,B.j,B.G),B.bs,B.aiw,B.de,B.amz,B.bs,B.aig,A.bQ(A.aJ(A.b([A.j3(B.f,!1,s,s,s,!1,s,s,new A.aJL(o,b),s,s,s,s,s,!1,o.a,s),new A.hR(1,B.cr,A.Z("Ciente, n\xe3o apresentar novamente",s,s,s,s,B.Hh,B.A,s),s)],p),B.k,B.aF,B.G),s,s,s)],p),B.k,s,B.j,B.G)
+$2(a,b){var s=null,r=A.bU(14),q=A.ag(166,B.f.t()>>>16&255,B.f.t()>>>8&255,B.f.t()&255),p=t.p,o=this.a,n=A.b0(A.b([B.ajQ,B.aJ,A.aJ(A.b([A.b9(s,B.qn,B.o,s,s,B.mu,s,s,s,s,B.nm,s,s,s),A.rY(A.b9(s,B.od,B.o,s,s,B.mt,s,48,s,s,s,s,s,48),B.p6)],p),B.k,B.j,B.G),B.bs,B.aiw,B.de,B.amz,B.bs,B.aig,A.bQ(A.aJ(A.b([A.j3(B.f,!1,s,s,s,!1,s,s,new A.aJL(o,b),s,s,s,s,s,!1,o.a,s),new A.hR(1,B.cr,A.Z("Ciente, n\xe3o apresentar novamente",s,s,s,s,B.Hh,B.z,s),s)],p),B.k,B.aF,B.G),s,s,s)],p),B.k,s,B.j,B.G)
 return A.dX(A.b([A.cx(B.HF,new A.aJM(o,a),A.cJ(s,s,B.f,s,s,s,s,s,s,B.h,s,s,s,s,s,s,s,s,s,s))],p),B.aF,B.q,n,s,new A.cT(r,new A.b4(q,1,B.E,-1)),B.Hz)},
 $S:86}
 A.aJL.prototype={
@@ -118618,7 +118618,7 @@ $0(){return A.aK(this.a,!1).b7(!0)},
 $S:0}
 A.aJc.prototype={
 $1(a){var s=null,r=J.c(this.a,"nome")
-r=A.bQ(A.Z(J.ad(r==null?"":r),s,s,s,s,s,B.A,s),s,s,s)
+r=A.bQ(A.Z(J.ad(r==null?"":r),s,s,s,s,s,B.z,s),s,s,s)
 return A.dX(A.b([A.bW(B.aiG,new A.aJa(a),s),A.bW(B.aiK,new A.aJb(a),s)],t.p),B.cj,s,B.aiU,s,s,r)},
 $S:12}
 A.aJa.prototype={
@@ -118644,7 +118644,7 @@ A.aJH.prototype={
 $1(a){return this.a.dM(J.c(a,"id"))},
 $S:72}
 A.aJq.prototype={
-$1(a){var s=null,r=this.a,q=A.bQ(A.Z(B.c.bY(r.y,new A.aJl())?"Confirma limpeza de jogadores?":r.aB1(),s,s,s,s,s,B.A,s),s,s,s),p=A.b([],t.p)
+$1(a){var s=null,r=this.a,q=A.bQ(A.Z(B.c.bY(r.y,new A.aJl())?"Confirma limpeza de jogadores?":r.aB1(),s,s,s,s,s,B.z,s),s,s,s),p=A.b([],t.p)
 if(B.c.bY(r.y,new A.aJm()))p.push(B.a52)
 p.push(A.bW(B.qm,new A.aJn(a),s))
 p.push(A.bW(B.aim,new A.aJo(r,a),A.jp(s,s,s,s,s,s,s,s,s,B.br,s,s,s,s,s,s,s,s,s,s)))
@@ -118826,7 +118826,7 @@ if(r===s.c)p.I(0,q)
 else p.l(0,q,r)},
 $S:0}
 A.aKi.prototype={
-$1(a){var s=null,r=A.Z(this.a===1?"Confirma exclus\xe3o do mensalista selecionado?":"Confirma exclus\xe3o dos mensalistas selecionados?",s,s,s,s,s,B.A,s)
+$1(a){var s=null,r=A.Z(this.a===1?"Confirma exclus\xe3o do mensalista selecionado?":"Confirma exclus\xe3o dos mensalistas selecionados?",s,s,s,s,s,B.z,s)
 return A.dX(A.b([A.bW(B.di,new A.aKg(a),s),A.bW(B.Hu,new A.aKh(a),s)],t.p),B.cj,s,s,s,s,r)},
 $S:12}
 A.aKg.prototype={
@@ -119378,7 +119378,7 @@ $1(a){return new A.kU(new A.aLf(this.a),null)},
 $S:75}
 A.aLf.prototype={
 $2(a,b){var s=null,r=A.bU(14),q=A.u0(B.f,1),p=this.a,o=t.p
-return A.nl(!1,A.b_4(s,B.v,A.b9(s,A.m6(A.b0(A.b([B.ajv,B.bU,B.ak2,A.bQ(A.aJ(A.b([A.j3(B.f,!1,s,s,s,!1,s,s,new A.aLd(p,b),s,s,s,s,s,!1,p.a,s),new A.hR(1,B.cr,A.Z("Ciente, n\xe3o apresentar novamente",s,s,s,s,B.Hh,B.A,s),s)],o),B.k,B.aF,B.G),s,s,s),B.aJ,new A.a6(1/0,s,A.cx(B.aiC,new A.aLe(p,a),A.cJ(s,s,B.f,s,s,s,0,s,s,B.h,s,s,B.al,s,new A.cT(A.bU(8),B.y),s,s,s,s,s)),s)],o),B.k,s,B.j,B.G),s,B.Ps,B.ag),B.o,s,B.rm,new A.c4(B.q,s,q,r,s,s,B.S),s,s,s,s,s,s,s,430),s,s,s,B.u8,B.FU,s,s,s),t.z)},
+return A.nl(!1,A.b_4(s,B.v,A.b9(s,A.m6(A.b0(A.b([B.ajv,B.bU,B.ak2,A.bQ(A.aJ(A.b([A.j3(B.f,!1,s,s,s,!1,s,s,new A.aLd(p,b),s,s,s,s,s,!1,p.a,s),new A.hR(1,B.cr,A.Z("Ciente, n\xe3o apresentar novamente",s,s,s,s,B.Hh,B.z,s),s)],o),B.k,B.aF,B.G),s,s,s),B.aJ,new A.a6(1/0,s,A.cx(B.aiC,new A.aLe(p,a),A.cJ(s,s,B.f,s,s,s,0,s,s,B.h,s,s,B.al,s,new A.cT(A.bU(8),B.y),s,s,s,s,s)),s)],o),B.k,s,B.j,B.G),s,B.Ps,B.ag),B.o,s,B.rm,new A.c4(B.q,s,q,r,s,s,B.S),s,s,s,s,s,s,s,430),s,s,s,B.u8,B.FU,s,s,s),t.z)},
 $S:655}
 A.aLd.prototype={
 $1(a){return this.b.$1(new A.aLc(this.a,a))},
@@ -120167,7 +120167,7 @@ s=A.ag(235,B.h.t()>>>16&255,B.h.t()>>>8&255,B.h.t()&255)
 r=A.bU(20)
 q=A.b([new A.c5(0,B.a6,A.ag(38,B.q.t()>>>16&255,B.q.t()>>>8&255,B.q.t()&255),B.a49,20)],t.F)
 p=t.p
-return A.bQ(A.EJ(n,A.b3x(A.b9(o,A.b0(A.b([A.b9(o,B.QU,B.o,o,o,new A.c4(A.ag(38,B.f.t()>>>16&255,B.f.t()>>>8&255,B.f.t()&255),o,o,o,o,o,B.fb),o,o,o,o,B.Pk,o,o,o),B.bL,A.Z("Recurso Premium",o,o,o,o,B.ahn,B.A,o),B.ac,A.Z(this.auZ(),o,o,o,o,B.afU,B.A,o),B.q1,A.aJ(A.b([A.bm(new A.Wk(new A.aN7(a),o,o,o,A.b6k(o,o,o,o,o,o,o,o,o,o,o,o,B.al,o,new A.cT(A.bU(10),B.y),new A.b4(B.fh,1,B.E,-1),o,o,o,o),o,o,!1,o,!0,o,B.ain,o),1),B.ls,A.bm(A.cx(B.ak9,new A.aN8(this,a),A.cJ(o,o,B.f,o,o,o,0,o,o,o,o,o,B.al,o,new A.cT(A.bU(10),B.y),o,o,o,o,o)),1)],p),B.k,B.j,B.n)],p),B.k,o,B.j,B.G),B.o,o,B.JU,new A.c4(s,o,o,r,q,o,B.S),o,o,o,o,B.np,o,o,380),new A.C7(6,6,o)),B.co),o,o,o)}}
+return A.bQ(A.EJ(n,A.b3x(A.b9(o,A.b0(A.b([A.b9(o,B.QU,B.o,o,o,new A.c4(A.ag(38,B.f.t()>>>16&255,B.f.t()>>>8&255,B.f.t()&255),o,o,o,o,o,B.fb),o,o,o,o,B.Pk,o,o,o),B.bL,A.Z("Recurso Premium",o,o,o,o,B.ahn,B.z,o),B.ac,A.Z(this.auZ(),o,o,o,o,B.afU,B.z,o),B.q1,A.aJ(A.b([A.bm(new A.Wk(new A.aN7(a),o,o,o,A.b6k(o,o,o,o,o,o,o,o,o,o,o,o,B.al,o,new A.cT(A.bU(10),B.y),new A.b4(B.fh,1,B.E,-1),o,o,o,o),o,o,!1,o,!0,o,B.ain,o),1),B.ls,A.bm(A.cx(B.ak9,new A.aN8(this,a),A.cJ(o,o,B.f,o,o,o,0,o,o,o,o,o,B.al,o,new A.cT(A.bU(10),B.y),o,o,o,o,o)),1)],p),B.k,B.j,B.n)],p),B.k,o,B.j,B.G),B.o,o,B.JU,new A.c4(s,o,o,r,q,o,B.S),o,o,o,o,B.np,o,o,380),new A.C7(6,6,o)),B.co),o,o,o)}}
 A.aN7.prototype={
 $0(){A.aK(this.a,!1).b7(!1)
 return null},
@@ -120457,7 +120457,7 @@ return s==null?0:s},
 YN(a,b){var s=null,r=A.pq(s,s,1,s,A.am(s,s,A.bq(s,s,s,s,s,s,s,s,s,s,s,b,s,s,B.K,s,s,!0,s,s,s,s,s,s,s,s),a),B.aL,B.ak,s,B.en,B.an)
 r.qN()
 return r.b.c},
-YO(a,b,c,d,e){var s,r=null,q=d===B.A,p=q?B.k:B.ad,o=A.b([],t.p)
+YO(a,b,c,d,e){var s,r=null,q=d===B.z,p=q?B.k:B.ad,o=A.b([],t.p)
 if(a)o.push(A.Z(e,r,r,r,r,B.bY,d,r))
 else{s=q?B.x:B.be
 o.push(A.agA(s,A.Z(e,1,r,r,!1,B.bY,d,r),B.hy))}if(c!=null)o.push(A.Z(c,r,r,r,r,B.qj,r,r))
@@ -120588,12 +120588,12 @@ if(a==="Sets fechados")return"Sets"
 return B.T.h(0,this.a.c).c==="variavel"?B.T.h(0,this.a.c).TD(a):a},
 X1(){var s=null,r=this.c
 r.toString
-return A.b0(A.b([A.b9(s,A.bQ(A.Z("Quem Joga",s,s,s,s,A.T(r).ok.f,s,s),s,s,s),B.o,B.f,s,s,s,s,s,s,B.aV,s,s,1/0),B.ae,B.ql,B.bC,A.Z(this.a.e,s,s,s,s,B.qg,B.A,s),B.bU],t.p),B.k,s,B.j,B.n)},
+return A.b0(A.b([A.b9(s,A.bQ(A.Z("Quem Joga",s,s,s,s,A.T(r).ok.f,s,s),s,s,s),B.o,B.f,s,s,s,s,s,s,B.aV,s,s,1/0),B.ae,B.ql,B.bC,A.Z(this.a.e,s,s,s,s,B.qg,B.z,s),B.bU],t.p),B.k,s,B.j,B.n)},
 auu(a,b,c,d,e){var s,r,q,p,o=null,n=A.bU(6),m=A.b([A.bm(new A.al(B.cH,A.Z(a,o,o,o,o,A.bq(o,o,d?B.f:B.h,o,o,o,o,o,o,o,o,15,o,o,B.K,o,o,!0,o,o,o,o,o,o,o,o),o,o),o),4)],t.p)
 for(s=J.aS(c),r=J.D(b),q=e!=null;s.v();){p=s.gN(s)
 if(q&&e!==p)p=""
 else{p=r.h(b,p)
-p=""+(p==null?0:p)}m.push(new A.hQ(2,B.dX,A.Z(p,o,o,o,o,B.az,B.A,o),o))}return A.b9(o,A.aJ(m,B.k,B.j,B.n),B.o,o,o,new A.c4(B.ch,o,o,n,o,o,B.S),o,o,o,B.cG,B.fo,o,o,o)},
+p=""+(p==null?0:p)}m.push(new A.hQ(2,B.dX,A.Z(p,o,o,o,o,B.az,B.z,o),o))}return A.b9(o,A.aJ(m,B.k,B.j,B.n),B.o,o,o,new A.c4(B.ch,o,o,n,o,o,B.S),o,o,o,B.cG,B.fo,o,o,o)},
 atz(a){var s,r,q,p,o,n,m,l=null,k=J.D(a),j=t.f,i=j.a(k.h(a,"time_1")),h=j.a(k.h(a,"time_2"))
 k=new A.aE_(this,a)
 j=new A.aDY()
@@ -120606,10 +120606,10 @@ n=B.T.h(0,this.a.c).c
 if(n==="sets"||n==="games_sets"){n=J.c(i,"sets")
 n=A.j(n==null?0:n)
 m=J.c(h,"sets")
-o.push(A.Z(n+"  Set  "+A.j(m==null?0:m),l,l,l,l,B.bY,l,l))}if(B.T.h(0,this.a.c).c==="games_sets"){n=J.c(i,"games")
+o.push(A.Z(n+"  Set  "+A.j(m==null?0:m),l,l,l,l,B.bY,B.z,l))}if(B.T.h(0,this.a.c).c==="games_sets"){n=J.c(i,"games")
 n=A.j(n==null?0:n)
 m=J.c(h,"games")
-o.push(A.Z(n+"  Game  "+A.j(m==null?0:m),l,l,l,l,B.bY,l,l))}o.push(A.aJ(A.b([j.$1(i),B.bB,s.$1(i),B.a51,s.$1(h),B.bB,j.$1(h)],p),B.k,B.j,B.n))
+o.push(A.Z(n+"  Game  "+A.j(m==null?0:m),l,l,l,l,B.bY,B.z,l))}o.push(A.aJ(A.b([j.$1(i),B.bB,s.$1(i),B.a51,s.$1(h),B.bB,j.$1(h)],p),B.k,B.j,B.n))
 o.push(B.aJ)
 o.push(new A.V7(A.aJ(A.b([A.bm(k.$2(i,1),1),B.aml,A.bm(k.$2(h,2),1)],p),B.ad,B.j,B.n),l))
 return new A.al(B.jX,A.mL(new A.al(B.u9,A.mL(new A.al(B.uc,A.b0(o,B.bh,l,B.j,B.n),l),new A.c4(B.q,l,l,q,l,l,B.S),B.cq),l),new A.c4(B.f,l,l,r,l,l,B.S),B.cq),l)},
@@ -120841,7 +120841,7 @@ $0(){return this.a.anT(this.b)},
 $S:0}
 A.aDt.prototype={
 $1(a){var s=null,r=A.bW(B.qm,new A.aDq(a),s),q=this.a,p=A.bW(B.HB,new A.aDr(q,a),A.jp(s,s,s,s,s,s,s,s,s,B.br,s,s,s,s,s,s,s,s,s,s)),o=A.jp(s,s,s,s,s,s,s,s,s,B.br,s,s,s,s,s,s,s,s,s,s)
-return A.dX(s,s,s,A.b0(A.b([r,p,A.bW(A.Z(this.b,s,s,s,s,s,B.A,s),new A.aDs(q,a),o)],t.p),B.bh,s,B.j,B.G),s,s,B.mB)},
+return A.dX(s,s,s,A.b0(A.b([r,p,A.bW(A.Z(this.b,s,s,s,s,s,B.z,s),new A.aDs(q,a),o)],t.p),B.bh,s,B.j,B.G),s,s,B.mB)},
 $S:12}
 A.aDq.prototype={
 $0(){A.aK(this.a,!1).b7(null)
@@ -121032,7 +121032,7 @@ for(r=J.aS(a),q=!j;r.v();){p=r.gN(r)
 o=j?new A.aDA(k,p):l
 n=k.CI(p)
 m=B.T.h(0,k.a.c).c==="variavel"&&B.T.h(0,k.a.c).d.ar(0,p)?"("+A.j(B.T.h(0,k.a.c).d.h(0,p))+")":l
-s.push(A.e9(B.a3,k.YO(q,k.r===p,m,B.A,n),B.V,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,l,o,l,l,l,l,l,l))}return k.YT(a,!0,s,j,i)},
+s.push(A.e9(B.a3,k.YO(q,k.r===p,m,B.z,n),B.V,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,l,o,l,l,l,l,l,l))}return k.YT(a,!0,s,j,i)},
 $S:676}
 A.aDz.prototype={
 $0(){var s=this.a
@@ -121058,7 +121058,7 @@ q=A.b([],t.p)
 for(p=J.aS(c),o=J.D(b),n=e!=null;p.v();){m=p.gN(p)
 if(n&&e!==m)m=""
 else{m=o.h(b,m)
-m=""+(m==null?0:m)}q.push(A.Z(m,k,k,k,k,B.az,B.A,k))}j=r.aof(c,q,j,s)}else j=r.auu(a,b,c,d,e)
+m=""+(m==null?0:m)}q.push(A.Z(m,k,k,k,k,B.az,B.z,k))}j=r.aof(c,q,j,s)}else j=r.auu(a,b,c,d,e)
 return j},
 $3(a,b,c){return this.$5$coletivo$ranking(a,b,c,!1,null)},
 $4$coletivo(a,b,c,d){return this.$5$coletivo$ranking(a,b,c,d,null)},
@@ -121349,25 +121349,25 @@ ajP(){return this.WT(!0)},
 a_Y(a,b){var s=null,r=A.pq(s,s,1,s,A.am(s,s,A.bq(s,s,s,s,s,s,s,s,s,s,s,b,s,s,B.K,s,s,!0,s,s,s,s,s,s,s,s),a),B.aL,B.ak,s,B.en,B.an)
 r.qN()
 return r.b.c},
-Ac(a,b,c){var s=null,r=b===B.A,q=r?B.k:B.ad,p=r?B.x:B.be
+Ac(a,b,c){var s=null,r=b===B.z,q=r?B.k:B.ad,p=r?B.x:B.be
 p=A.b([A.agA(p,A.Z(c,1,s,s,!1,B.bY,b,s),B.hy),B.de],t.p)
 if(a){r=r?B.x:B.be
 p.push(A.agA(r,A.b9(s,s,B.o,B.f,s,s,s,2,s,s,s,s,s,this.a_Y(c,s)),B.hy))}else p.push(B.bC)
 return A.b0(p,q,s,B.j,B.G)},
 a34(a,b){return this.Ac(a,B.bD,b)},
-Gu(a,b,c,d){var s=null,r=c===B.A?B.k:B.ad,q=A.b([A.Z(d,s,s,s,s,A.bq(s,s,B.f,s,s,s,s,s,s,s,s,a,s,s,B.K,s,s,!0,s,s,s,s,s,s,s,s),c,s),B.iQ],t.p)
+Gu(a,b,c,d){var s=null,r=c===B.z?B.k:B.ad,q=A.b([A.Z(d,s,s,s,s,A.bq(s,s,B.f,s,s,s,s,s,s,s,s,a,s,s,B.K,s,s,!0,s,s,s,s,s,s,s,s),c,s),B.iQ],t.p)
 if(b)q.push(A.b9(s,s,B.o,B.f,s,s,s,2,s,s,s,s,s,this.a_Y(d,a)))
 else q.push(B.bC)
 return A.b0(q,r,s,B.j,B.G)},
 aAS(a,b){return this.Gu(null,a,B.bD,b)},
 X2(){var s=this,r=null
-return A.aJ(A.b([A.bm(A.e9(B.a3,new A.al(B.cH,s.aAS(s.ay==="goleiro","Goleiros"),r),B.V,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,new A.aEG(s),r,r,r,r,r,r),4),A.bm(A.e9(B.a3,s.Gu(12,s.ay==="gols_sofridos",B.A,"Gols Sofridos"),B.V,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,new A.aEH(s),r,r,r,r,r,r),2),A.bm(A.e9(B.a3,s.Gu(12,s.ay==="partidas",B.A,"Partidas"),B.V,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,new A.aEI(s),r,r,r,r,r,r),2),A.bm(A.e9(B.a3,s.Gu(12,s.ay==="media",B.A,"M\xe9dia/Partidas"),B.V,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,new A.aEJ(s),r,r,r,r,r,r),3)],t.p),B.ad,B.j,B.n)},
+return A.aJ(A.b([A.bm(A.e9(B.a3,new A.al(B.cH,s.aAS(s.ay==="goleiro","Goleiros"),r),B.V,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,new A.aEG(s),r,r,r,r,r,r),4),A.bm(A.e9(B.a3,s.Gu(12,s.ay==="gols_sofridos",B.z,"Gols Sofridos"),B.V,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,new A.aEH(s),r,r,r,r,r,r),2),A.bm(A.e9(B.a3,s.Gu(12,s.ay==="partidas",B.z,"Partidas"),B.V,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,new A.aEI(s),r,r,r,r,r,r),2),A.bm(A.e9(B.a3,s.Gu(12,s.ay==="media",B.z,"M\xe9dia/Partidas"),B.V,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,new A.aEJ(s),r,r,r,r,r,r),3)],t.p),B.ad,B.j,B.n)},
 auv(a){var s,r,q,p=null,o=J.D(a),n=A.au(o.h(a,"gols_sofridos")),m=A.au(o.h(a,"partidas")),l=m>0?n/m:0,k=A.bU(6)
 o=A.bm(new A.al(B.cH,A.Z(J.ad(o.h(a,"nome")),p,p,p,p,B.bZ,p,p),p),4)
-s=A.bm(A.Z(""+n,p,p,p,p,B.az,B.A,p),2)
-r=A.bm(A.Z(""+m,p,p,p,p,B.az,B.A,p),2)
+s=A.bm(A.Z(""+n,p,p,p,p,B.az,B.z,p),2)
+r=A.bm(A.Z(""+m,p,p,p,p,B.az,B.z,p),2)
 q=B.d.av(l,2)
-return A.b9(p,A.aJ(A.b([o,s,r,A.bm(A.Z(A.ih(q,".",","),p,p,p,p,B.az,B.A,p),3)],t.p),B.k,B.j,B.n),B.o,p,p,new A.c4(B.ch,p,p,k,p,p,B.S),p,p,p,B.cG,B.fo,p,p,p)},
+return A.b9(p,A.aJ(A.b([o,s,r,A.bm(A.Z(A.ih(q,".",","),p,p,p,p,B.az,B.z,p),3)],t.p),B.k,B.j,B.n),B.o,p,p,new A.c4(B.ch,p,p,k,p,p,B.S),p,p,p,B.cG,B.fo,p,p,p)},
 rW(a){return this.aup(a)},
 aup(a2){var s=0,r=A.u(t.H),q,p=2,o=[],n=this,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1
 var $async$rW=A.v(function(a4,a5){if(a4===1){o.push(a5)
@@ -121453,9 +121453,9 @@ m=A.bN(m,null,o).w
 l=p.c
 l.toString
 k=t.p
-l=A.b([A.b9(null,A.bQ(A.Z("Quem Joga",null,null,null,null,A.T(l).ok.f,null,null),null,null,null),B.o,B.f,null,null,null,null,null,null,B.aV,null,null,1/0),B.ae,A.bQ(A.b0(A.b([B.ql,B.bC,A.Z(p.a.d,null,B.am,null,null,B.qg,B.A,null)],k),B.k,null,B.j,B.G),null,null,null),B.bU],k)
+l=A.b([A.b9(null,A.bQ(A.Z("Quem Joga",null,null,null,null,A.T(l).ok.f,null,null),null,null,null),B.o,B.f,null,null,null,null,null,null,B.aV,null,null,1/0),B.ae,A.bQ(A.b0(A.b([B.ql,B.bC,A.Z(p.a.d,null,B.am,null,null,B.qg,B.z,null)],k),B.k,null,B.j,B.G),null,null,null),B.bU],k)
 if(p.a.d==="Geral")B.c.L(l,A.b([new A.al(B.dW,p.WU(),null),p.WT(!1),B.bs],k))
-l.push(new A.al(B.dW,A.aJ(A.b([A.bm(new A.al(B.cH,p.a34(p.ax==="nome","Jogadores"),null),4),A.bm(new A.dt(B.x,null,null,new A.al(B.jY,p.Ac(p.ax==="gols",B.A,"Gols"),null),null),2),A.bm(new A.dt(B.x,null,null,new A.al(B.jY,p.Ac(p.ax==="assist",B.A,"Assist\xeancias"),null),null),2)],k),B.k,B.j,B.n),null))
+l.push(new A.al(B.dW,A.aJ(A.b([A.bm(new A.al(B.cH,p.a34(p.ax==="nome","Jogadores"),null),4),A.bm(new A.dt(B.x,null,null,new A.al(B.jY,p.Ac(p.ax==="gols",B.z,"Gols"),null),null),2),A.bm(new A.dt(B.x,null,null,new A.al(B.jY,p.Ac(p.ax==="assist",B.z,"Assist\xeancias"),null),null),2)],k),B.k,B.j,B.n),null))
 l.push(B.ae)
 j=p.r
 j===$&&A.a()
@@ -121636,12 +121636,12 @@ if(j.CW)return B.l9
 s=j.as
 r=A.b9(i,A.bQ(A.Z("Quem Joga",i,i,i,i,A.T(a).ok.f,i,i),i,i,i),B.o,B.f,i,i,i,i,i,i,B.aV,i,i,1/0)
 q=t.p
-p=A.bQ(A.b0(A.b([B.ql,B.bC,A.Z(j.a.d,i,B.am,i,i,B.qg,B.A,i)],q),B.k,i,B.j,B.G),i,i,i)
+p=A.bQ(A.b0(A.b([B.ql,B.bC,A.Z(j.a.d,i,B.am,i,i,B.qg,B.z,i)],q),B.k,i,B.j,B.G),i,i,i)
 o=A.b([],q)
 if(j.a.d==="Geral")o.push(j.WU())
 n=A.b([],q)
 if(j.a.d==="Geral")B.c.L(n,A.b([j.ajP(),B.bs],q))
-n.push(new A.al(B.dW,A.aJ(A.b([A.bm(A.e9(B.a3,new A.al(B.cH,j.a34(j.ax==="nome","Jogadores"),i),B.V,!1,i,i,i,i,i,i,i,i,i,i,i,i,i,i,new A.aF3(j),i,i,i,i,i,i),4),A.bm(A.e9(B.a3,new A.dt(B.x,i,i,new A.al(B.jY,j.Ac(j.ax==="gols",B.A,"Gols"),i),i),B.V,!1,i,i,i,i,i,i,i,i,i,i,i,i,i,i,new A.aF4(j),i,i,i,i,i,i),2),A.bm(A.e9(B.a3,new A.dt(B.x,i,i,new A.al(B.jY,j.Ac(j.ax==="assist",B.A,"Assist\xeancias"),i),i),B.V,!1,i,i,i,i,i,i,i,i,i,i,i,i,i,i,new A.aF5(j),i,i,i,i,i,i),2)],q),B.k,B.j,B.n),i))
+n.push(new A.al(B.dW,A.aJ(A.b([A.bm(A.e9(B.a3,new A.al(B.cH,j.a34(j.ax==="nome","Jogadores"),i),B.V,!1,i,i,i,i,i,i,i,i,i,i,i,i,i,i,new A.aF3(j),i,i,i,i,i,i),4),A.bm(A.e9(B.a3,new A.dt(B.x,i,i,new A.al(B.jY,j.Ac(j.ax==="gols",B.z,"Gols"),i),i),B.V,!1,i,i,i,i,i,i,i,i,i,i,i,i,i,i,new A.aF4(j),i,i,i,i,i,i),2),A.bm(A.e9(B.a3,new A.dt(B.x,i,i,new A.al(B.jY,j.Ac(j.ax==="assist",B.z,"Assist\xeancias"),i),i),B.V,!1,i,i,i,i,i,i,i,i,i,i,i,i,i,i,new A.aF5(j),i,i,i,i,i,i),2)],q),B.k,B.j,B.n),i))
 n.push(B.ae)
 n=A.b0(n,B.k,i,B.j,B.G)
 m=j.r
@@ -121826,7 +121826,7 @@ $0(){this.a.CW=!1},
 $S:0}
 A.aER.prototype={
 $1(a){var s=null,r=A.bW(B.qm,new A.aEO(a),s),q=this.a,p=A.bW(B.HB,new A.aEP(q,a),A.jp(s,s,s,s,s,s,s,s,s,B.br,s,s,s,s,s,s,s,s,s,s)),o=A.jp(s,s,s,s,s,s,s,s,s,B.br,s,s,s,s,s,s,s,s,s,s)
-return A.dX(s,s,s,A.b0(A.b([r,p,A.bW(A.Z(this.b,s,s,s,s,s,B.A,s),new A.aEQ(q,a),o)],t.p),B.bh,s,B.j,B.G),s,s,B.mB)},
+return A.dX(s,s,s,A.b0(A.b([r,p,A.bW(A.Z(this.b,s,s,s,s,s,B.z,s),new A.aEQ(q,a),o)],t.p),B.bh,s,B.j,B.G),s,s,B.mB)},
 $S:12}
 A.aEO.prototype={
 $0(){A.aK(this.a,!1).b7(null)
@@ -121889,7 +121889,7 @@ return a+(s.hf(r.h(b,"gols_pontos"))>0&&s.hf(r.h(b,"gols_contra"))<0?2:1)},
 $S:682}
 A.aEz.prototype={
 $1(a){var s=null
-return A.bm(A.b9(B.x,A.Z(a,1,B.am,s,s,B.bZ,B.A,s),B.o,s,s,B.rp,s,34,s,s,B.nr,s,s,s),1)},
+return A.bm(A.b9(B.x,A.Z(a,1,B.am,s,s,B.bZ,B.z,s),B.o,s,s,B.rp,s,34,s,s,B.nr,s,s,s),1)},
 $S:683}
 A.aEC.prototype={
 $1(a){var s=null,r=A.u0(B.hT,1),q=A.bU(5)
@@ -122279,7 +122279,7 @@ A.aMd.prototype={
 $0(){return this.a.at=!1},
 $S:0}
 A.aM7.prototype={
-$1(a){var s=null,r=A.Z(this.b,s,s,s,s,B.Hd,B.A,s)
+$1(a){var s=null,r=A.Z(this.b,s,s,s,s,B.Hd,B.z,s)
 return A.dX(A.b([A.bW(B.Hr,new A.aM6(this.a),s)],t.p),B.aF,s,r,s,s,s)},
 $S:12}
 A.aM6.prototype={
@@ -122565,7 +122565,7 @@ case 2:return A.q(o.at(-1),r)}})
 return A.t($async$mL,r)},
 H6(a,b){var s=null,r=A.cJ(s,s,B.f,s,s,s,s,s,s,B.h,s,s,B.al,s,s,s,s,s,s,s)
 return new A.al(B.d0,new A.a6(1/0,s,A.cx(A.Z(a,s,s,s,s,s,s,s),b,r),s),s)},
-aNf(a,b){var s=null,r=A.b([A.Z(a,s,s,s,s,B.bY,B.A,s)],t.p)
+aNf(a,b){var s=null,r=A.b([A.Z(a,s,s,s,s,B.bY,B.z,s)],t.p)
 if(b!=null)r.push(A.Z(b,s,s,s,s,B.qj,s,s))
 return A.b0(r,B.k,s,B.j,B.G)},
 aN7(a){var s,r,q,p,o,n,m,l,k,j,i=this,h="jogador_id",g="Erro do advers\xe1rio",f=i.a.c,e=f.c,d=e==="sets",c=d||e==="games_sets"
@@ -122752,7 +122752,7 @@ g=n?134:j
 if(p){f=s[k]
 f=r.a.c.TD(f)
 e=l?"("+A.j(m.h(0,s[k]))+")":c
-f=A.b([A.Z(f,c,c,c,c,B.bY,B.A,c)],b)
+f=A.b([A.Z(f,c,c,c,c,B.bY,B.z,c)],b)
 if(e!=null)f.push(A.Z(e,c,c,c,c,B.qj,c,c))
 f=A.b0(f,B.k,c,B.j,B.G)}else f=r.aDt(q[a0],s[k])
 a.push(new A.a6(j,i,new A.dt(h,c,c,new A.a6(g,c,new A.cZ(B.x,c,c,f,c),c),c),c))}return A.aJ(a,B.k,B.j,B.n)},
@@ -122907,7 +122907,7 @@ if(s.a.r==="menos")return!s.at&&s.x&&s.as!=null
 return s.x&&s.r.a!==0},
 P(a){var s,r,q,p,o=this,n=null,m="ultimate_frisbee",l=o.ax,k=t.p,j=A.b([A.b9(n,A.bQ(A.Z("Quem Joga",n,n,n,n,A.T(a).ok.f,n,n),n,n,n),B.o,B.f,n,n,n,n,n,n,B.aV,n,n,1/0),B.ae,A.eO(B.x,A.b([B.GB,new A.dt(B.be,n,n,A.ej(n,n,B.oe,n,n,new A.aOf(a),n,n,n),n)],k),B.t,B.aS,n)],k),i=o.a.d
 if(i.length!==0)j.push(A.Z(i,n,n,n,n,B.dH,n,n))
-i=A.aJ(A.b([B.PI,new A.a6(90,n,A.Z(o.a.c===m?"Ponto":"Gol",n,n,n,n,B.bY,B.A,n),n),B.lr,B.ac6],k),B.k,B.j,B.n)
+i=A.aJ(A.b([B.PI,new A.a6(90,n,A.Z(o.a.c===m?"Ponto":"Gol",n,n,n,n,B.bY,B.z,n),n),B.lr,B.ac6],k),B.k,B.j,B.n)
 s=A.b([],k)
 if(o.at)s.push(B.fe)
 else{if(o.ay)r=o.a.w
@@ -123120,7 +123120,7 @@ A.aOb.prototype={
 $0(){this.a.ax=!1},
 $S:0}
 A.aOc.prototype={
-$1(a){var s=null,r=A.Z(this.a,s,s,s,s,s,B.A,s)
+$1(a){var s=null,r=A.Z(this.a,s,s,s,s,s,B.z,s)
 return A.dX(A.b([A.bW(B.f_,new A.aO8(this.b),s)],t.p),B.aF,s,r,s,s,s)},
 $S:12}
 A.aO8.prototype={
@@ -125464,7 +125464,7 @@ A.aSi.prototype={
 $1(a){var s,r=null
 if(this.a)s="Time exclu\xeddo. Para que um jogador(a) volte a jogar, acesse a tela Jogadores, edite o cadastro e altere o status para 'Dispon\xedvel para jogar'."
 else{s=this.b
-s=(s==null?"Jogador":s)+" saiu do jogo. Para voltar a jogar, acesse a tela Jogadores, edite o cadastro e altere o status para 'Dispon\xedvel para jogar'."}s=A.Z(s,r,r,r,r,B.ahC,B.A,r)
+s=(s==null?"Jogador":s)+" saiu do jogo. Para voltar a jogar, acesse a tela Jogadores, edite o cadastro e altere o status para 'Dispon\xedvel para jogar'."}s=A.Z(s,r,r,r,r,B.ahC,B.z,r)
 return A.dX(A.b([A.bW(B.f_,new A.aSh(a),r)],t.p),B.aF,r,s,r,r,r)},
 $S:12}
 A.aSh.prototype={
@@ -125511,7 +125511,7 @@ if(q==null)q="futebol"}else q=s.r
 return new A.n8(p,q,r,null)},
 $S:120}
 A.aUK.prototype={
-$1(a){var s=null,r=A.Z(this.b,s,s,s,s,s,B.A,s)
+$1(a){var s=null,r=A.Z(this.b,s,s,s,s,s,B.z,s)
 return A.dX(A.b([A.bW(B.f_,new A.aUJ(this.a),s)],t.p),B.aF,s,r,s,s,s)},
 $S:12}
 A.aUJ.prototype={
@@ -126113,7 +126113,7 @@ case 5:case 3:return A.r(null,r)}})
 return A.t($async$$0,r)},
 $S:2}
 A.aSp.prototype={
-$1(a){var s=null,r=A.Z("Retirar "+A.j(J.c(this.b,"nome"))+" do time?",s,s,s,s,s,B.A,s),q=this.a
+$1(a){var s=null,r=A.Z("Retirar "+A.j(J.c(this.b,"nome"))+" do time?",s,s,s,s,s,B.z,s),q=this.a
 return A.dX(A.b([A.bW(B.di,new A.aSn(q),s),A.bW(B.Hw,new A.aSo(q),s)],t.p),B.aF,s,s,s,s,r)},
 $S:12}
 A.aSn.prototype={
@@ -126459,7 +126459,7 @@ case 5:case 3:return A.r(null,r)}})
 return A.t($async$$0,r)},
 $S:2}
 A.aTj.prototype={
-$1(a){var s=null,r=A.bQ(A.Z("Retirar "+A.j(J.c(this.b,"nome"))+" do time?",s,s,s,s,s,B.A,s),s,s,s),q=this.a
+$1(a){var s=null,r=A.bQ(A.Z("Retirar "+A.j(J.c(this.b,"nome"))+" do time?",s,s,s,s,s,B.z,s),s,s,s),q=this.a
 return A.dX(A.b([A.bW(B.di,new A.aTh(q),s),A.bW(B.Hw,new A.aTi(q),s)],t.p),B.aF,s,s,s,s,r)},
 $S:12}
 A.aTh.prototype={
@@ -133055,8 +133055,8 @@ B.ajV=new A.a5("Nenhum confronto com pontua\xe7\xe3o.",null,B.bX,null,null,null,
 B.M0=new A.cZ(B.x,null,null,B.ajV,null)
 B.K=new A.kB(6,700)
 B.Hl=new A.A(!0,null,null,null,null,null,14,B.K,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.A=new A.pn(2,"center")
-B.aj0=new A.a5("Confirma exclus\xe3o?",null,B.Hl,B.A,null,null,null,null,null,null)
+B.z=new A.pn(2,"center")
+B.aj0=new A.a5("Confirma exclus\xe3o?",null,B.Hl,B.z,null,null,null,null,null,null)
 B.M1=new A.cZ(B.x,null,null,B.aj0,null)
 B.aph=new A.ay4(0,"material")
 B.rM=new A.kr(null,null,null,null,null,B.f,null,null,null,null)
@@ -133064,17 +133064,17 @@ B.fe=new A.cZ(B.x,null,null,B.rM,null)
 B.eZ=new A.A(!0,B.f,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aid=new A.a5("Brecha",null,B.eZ,null,null,null,null,null,null,null)
 B.rK=new A.cZ(B.x,null,null,B.aid,null)
-B.aiM=new A.a5("Selecione o esporte",null,null,B.A,null,null,null,null,null,null)
+B.aiM=new A.a5("Selecione o esporte",null,null,B.z,null,null,null,null,null,null)
 B.M7=new A.cZ(B.x,null,null,B.aiM,null)
 B.bN=new A.H(0.5411764705882353,1,1,1,B.i)
 B.qh=new A.A(!0,B.bN,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.HA=new A.a5("Nenhum mensalista para o filtro selecionado",null,B.qh,null,null,null,null,null,null,null)
 B.Mb=new A.cZ(B.x,null,null,B.HA,null)
-B.aiP=new A.a5("Confirma exclus\xe3o?",null,null,B.A,null,null,null,null,null,null)
+B.aiP=new A.a5("Confirma exclus\xe3o?",null,null,B.z,null,null,null,null,null,null)
 B.mB=new A.cZ(B.x,null,null,B.aiP,null)
 B.rN=new A.kr(null,null,null,null,null,null,null,null,null,null)
 B.mC=new A.cZ(B.x,null,null,B.rN,null)
-B.ajW=new A.a5("Aten\xe7\xe3o",null,null,B.A,null,null,null,null,null,null)
+B.ajW=new A.a5("Aten\xe7\xe3o",null,null,B.z,null,null,null,null,null,null)
 B.Mc=new A.cZ(B.x,null,null,B.ajW,null)
 B.adE=new A.A(!0,B.M,null,null,null,null,16,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.ai8=new A.a5("Nenhum jogador dispon\xedvel",null,B.adE,null,null,null,null,null,null,null)
@@ -133082,9 +133082,9 @@ B.Me=new A.cZ(B.x,null,null,B.ai8,null)
 B.aeL=new A.A(!0,null,null,null,null,null,15,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aj1=new A.a5("Selecione",null,B.aeL,null,null,null,null,null,null,null)
 B.Mg=new A.cZ(B.x,null,null,B.aj1,null)
-B.ajT=new A.a5("Esqueci minha senha",null,null,B.A,null,null,null,null,null,null)
+B.ajT=new A.a5("Esqueci minha senha",null,null,B.z,null,null,null,null,null,null)
 B.Mh=new A.cZ(B.x,null,null,B.ajT,null)
-B.aiH=new A.a5("Seu tempo Premium est\xe1 acabando",null,B.Hl,B.A,null,null,null,null,null,null)
+B.aiH=new A.a5("Seu tempo Premium est\xe1 acabando",null,B.Hl,B.z,null,null,null,null,null,null)
 B.Mi=new A.cZ(B.x,null,null,B.aiH,null)
 B.dR=new A.acI(1,"onScrollUpdate")
 B.rL=new A.acJ(4,"luminance")
@@ -133639,7 +133639,7 @@ B.Q4=new A.uI(1,"low")
 B.ka=new A.uI(2,"medium")
 B.kb=new A.uI(3,"high")
 B.Ho=new A.A(!0,B.f,null,null,null,null,18,B.K,null,null,null,null,1.3,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.aji=new A.a5("Voc\xea define, n\xf3s organizamos!",null,B.Ho,B.A,null,null,null,1,null,null)
+B.aji=new A.a5("Voc\xea define, n\xf3s organizamos!",null,B.Ho,B.z,null,null,null,1,null,null)
 B.Q5=new A.FV(B.hy,B.x,B.aji,null)
 B.W=new A.O(0,0)
 B.Q6=new A.TG(B.W,B.W)
@@ -133755,7 +133755,7 @@ B.i8=new A.db(B.i7,14,B.f,null,null)
 B.QU=new A.db(B.uN,40,B.f,null,null)
 B.Qx=new A.d6(57912,"MaterialIcons",!1)
 B.QW=new A.db(B.Qx,42,B.f,null,null)
-B.z=new A.hr(0,"none")
+B.A=new A.hr(0,"none")
 B.uU=new A.hr(1,"byte")
 B.uV=new A.hr(10,"sRational")
 B.uW=new A.hr(11,"single")
@@ -134121,7 +134121,7 @@ B.e7=new A.pn(1,"right")
 B.iU=new A.pn(3,"justify")
 B.aL=new A.pn(4,"start")
 B.lx=new A.pn(5,"end")
-B.UF=s([B.bD,B.e7,B.A,B.iU,B.aL,B.lx],A.ay("C<pn>"))
+B.UF=s([B.bD,B.e7,B.z,B.iU,B.aL,B.lx],A.ay("C<pn>"))
 B.EW=new A.w6(0,"inapp")
 B.EX=new A.w6(1,"subs")
 B.UG=s([B.EW,B.EX],A.ay("C<w6>"))
@@ -134298,7 +134298,7 @@ B.t6=new A.H(0.09803921568627451,0,0,0,B.i)
 B.l=new A.m(0,0)
 B.Kg=new A.c5(0.2,B.Jq,B.t6,B.l,11)
 B.WT=s([B.Kg],t.F)
-B.vE=s([B.z,B.uU,B.aE,B.aq,B.bH,B.ci,B.uZ,B.fI,B.v_,B.v0,B.uV,B.uW,B.uX,B.uY],A.ay("C<hr>"))
+B.vE=s([B.A,B.uU,B.aE,B.aq,B.bH,B.ci,B.uZ,B.fI,B.v_,B.v0,B.uV,B.uW,B.uX,B.uY],A.ay("C<hr>"))
 B.c7={valor:0,sigla:1}
 B.a2D=new A.bE(B.c7,[1,"Seg"],t.EU)
 B.a2N=new A.bE(B.c7,[2,"Ter"],t.EU)
@@ -136023,7 +136023,7 @@ B.P9=new A.ah(0,1,8,0)
 B.eY=new A.A(!0,B.f,null,null,null,null,16,B.K,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aio=new A.a5("\u2022",null,B.eY,null,null,null,null,null,null,null)
 B.pc=new A.al(B.P9,B.aio,null)
-B.ajq=new A.a5("Somente os jogadores selecionados ser\xe3o retirados da lista.",null,null,B.A,null,null,null,null,null,null)
+B.ajq=new A.a5("Somente os jogadores selecionados ser\xe3o retirados da lista.",null,null,B.z,null,null,null,null,null,null)
 B.a52=new A.al(B.cG,B.ajq,null)
 B.u1=new A.ah(0,2,0,0)
 B.Qt=new A.d6(57690,"MaterialIcons",!1)
@@ -136046,11 +136046,11 @@ B.QN=new A.db(B.Qs,20,B.a2Y,null,null)
 B.a54=new A.al(B.u1,B.QN,null)
 B.Pz=new A.ah(5,0,0,0)
 B.a55=new A.al(B.Pz,B.i8,null)
-B.ajI=new A.a5("Em poucos minutos voc\xea pega o jeito. Depois tudo flui.",null,B.eY,B.A,null,null,null,null,null,null)
+B.ajI=new A.a5("Em poucos minutos voc\xea pega o jeito. Depois tudo flui.",null,B.eY,B.z,null,null,null,null,null,null)
 B.M3=new A.cZ(B.x,null,null,B.ajI,null)
 B.Bi=new A.al(B.dW,B.M3,null)
 B.Pb=new A.ah(0,8,0,0)
-B.iX=new A.a5("Legenda dos \xedcones",null,B.e9,B.A,null,null,null,null,null,null)
+B.iX=new A.a5("Legenda dos \xedcones",null,B.e9,B.z,null,null,null,null,null,null)
 B.a56=new A.al(B.Pb,B.iX,null)
 B.ac2=new A.a6(40,null,B.oe,null)
 B.a58=new A.al(B.nu,B.ac2,null)
@@ -136560,7 +136560,7 @@ B.aiL=new A.a5("Em jogo",null,B.e8,null,null,null,null,null,null,null)
 B.WX=s([B.aiL,B.q2,B.Gt],t.p)
 B.NT=new A.qg(B.ag,B.aF,B.n,B.k,null,B.bn,null,0,B.WX,null)
 B.GE=new A.a6(null,34,B.NT,null)
-B.ake=new A.a5("Assist\xeancia",null,B.bY,B.A,null,null,null,null,null,null)
+B.ake=new A.a5("Assist\xeancia",null,B.bY,B.z,null,null,null,null,null,null)
 B.ac6=new A.a6(90,null,B.ake,null)
 B.ac7=new A.a6(40,null,B.of,null)
 B.QG=new A.db(B.d2,18,B.aP,null,null)
@@ -137038,10 +137038,10 @@ B.ai7=new A.a5("Vamos l\xe1!",null,B.hc,null,null,null,null,null,null,null)
 B.aia=new A.a5("Termos de Uso",null,null,null,null,null,null,null,null,null)
 B.aib=new A.a5("Renovar",null,B.bY,null,null,null,null,null,null,null)
 B.aic=new A.a5("Entrar",null,null,null,null,null,null,null,null,null)
-B.aig=new A.a5("Depois, clique em Confirmar 'escolha'.",null,B.az,B.A,null,null,null,null,null,null)
+B.aig=new A.a5("Depois, clique em Confirmar 'escolha'.",null,B.az,B.z,null,null,null,null,null,null)
 B.aij=new A.a5("Mensalista",null,B.bZ,null,null,null,null,null,null,null)
 B.ail=new A.a5("Esqueci minha senha",null,null,null,null,null,null,null,null,null)
-B.aim=new A.a5("Excluir tudo",null,null,B.A,null,null,null,null,null,null)
+B.aim=new A.a5("Excluir tudo",null,null,B.z,null,null,null,null,null,null)
 B.aeZ=new A.A(!0,B.ab,null,null,null,null,null,B.fy,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.ain=new A.a5("Continuar gr\xe1tis",null,B.aeZ,null,null,null,null,null,null,null)
 B.air=new A.a5("Cadastrar",null,B.bX,null,null,null,null,null,null,null)
@@ -137051,7 +137051,7 @@ B.ait=new A.a5("Link de Confirma\xe7\xe3o",null,null,null,null,null,null,null,nu
 B.aiu=new A.a5("Cadastrar",null,null,null,null,null,null,null,null,null)
 B.qk=new A.A(!0,B.br,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aiv=new A.a5("Sim",null,B.qk,null,null,null,null,null,null,null)
-B.aiw=new A.a5("Se j\xe1 \xe9 mensalista, selecione:",null,B.az,B.A,null,null,null,null,null,null)
+B.aiw=new A.a5("Se j\xe1 \xe9 mensalista, selecione:",null,B.az,B.z,null,null,null,null,null,null)
 B.aix=new A.a5("Copiar Link",null,null,null,null,null,null,null,null,null)
 B.f_=new A.a5("OK",null,null,null,null,null,null,null,null,null)
 B.ql=new A.a5("Estat\xedstica",null,B.dG,null,null,null,null,null,null,null)
@@ -137066,10 +137066,10 @@ B.aiK=new A.a5("Continuar",null,B.qk,null,null,null,null,null,null,null)
 B.Ht=new A.a5("Compartilhar",null,null,null,null,null,null,null,null,null)
 B.Hu=new A.a5("Excluir",null,null,null,null,null,null,null,null,null)
 B.aiN=new A.a5("Definir plano",null,B.e9,null,null,null,null,null,null,null)
-B.aiQ=new A.a5("Manter estat\xedsticas de mensalistas",null,null,B.A,null,null,null,null,null,null)
+B.aiQ=new A.a5("Manter estat\xedsticas de mensalistas",null,null,B.z,null,null,null,null,null,null)
 B.aiS=new A.a5("Link de organizador",null,null,null,null,null,null,null,null,null)
 B.aiT=new A.a5("Cancelar Link",null,B.qk,null,null,null,null,null,null,null)
-B.aiU=new A.a5("Sair\xe1 do time atual.\n\nToda estat\xedstica referente seguir\xe1 preservada.",null,null,B.A,null,null,null,null,null,null)
+B.aiU=new A.a5("Sair\xe1 do time atual.\n\nToda estat\xedstica referente seguir\xe1 preservada.",null,null,B.z,null,null,null,null,null,null)
 B.aiW=new A.a5("Selecione o jogador respons\xe1vel pelo gol ou ponto e, quando aplic\xe1vel, pela assist\xeancia.",null,null,null,null,null,null,null,null,null)
 B.Hv=new A.a5("Ciente!",null,null,null,null,null,null,null,null,null)
 B.aiZ=new A.a5("Ir para o login",null,null,null,null,null,null,null,null,null)
@@ -137083,14 +137083,14 @@ B.aj8=new A.a5("Montar time",null,B.e8,null,null,null,null,null,null,null)
 B.Hx=new A.a5("Quem fez?",null,null,null,null,null,null,null,null,null)
 B.ajc=new A.a5("Plano Premium",null,B.eY,null,null,null,null,null,null,null)
 B.ajd=new A.a5("Salvar",null,B.e8,null,null,null,null,null,null,null)
-B.aje=new A.a5("Cancelar Link",null,null,B.A,null,null,null,null,null,null)
-B.ajf=new A.a5("O Quem Joga facilita",null,B.Ho,B.A,null,null,null,null,null,null)
+B.aje=new A.a5("Cancelar Link",null,null,B.z,null,null,null,null,null,null)
+B.ajf=new A.a5("O Quem Joga facilita",null,B.Ho,B.z,null,null,null,null,null,null)
 B.ajg=new A.a5("Consultar times novamente",null,null,null,null,null,null,null,null,null)
 B.ajk=new A.a5("Pol\xedtica de Privacidade",null,B.lC,null,null,null,null,null,null,null)
-B.ajl=new A.a5("Retirar da lista de presen\xe7a",null,null,B.A,null,null,null,null,null,null)
+B.ajl=new A.a5("Retirar da lista de presen\xe7a",null,null,B.z,null,null,null,null,null,null)
 B.ajm=new A.a5("Salvar time",null,null,null,null,null,null,null,null,null)
-B.qm=new A.a5("Cancelar",null,null,B.A,null,null,null,null,null,null)
-B.ajn=new A.a5("Todos os dados vinculados a esta conta ser\xe3o permanentemente exclu\xeddos.\n\nEsta a\xe7\xe3o n\xe3o poder\xe1 ser desfeita.",null,null,B.A,null,null,null,null,null,null)
+B.qm=new A.a5("Cancelar",null,null,B.z,null,null,null,null,null,null)
+B.ajn=new A.a5("Todos os dados vinculados a esta conta ser\xe3o permanentemente exclu\xeddos.\n\nEsta a\xe7\xe3o n\xe3o poder\xe1 ser desfeita.",null,null,B.z,null,null,null,null,null,null)
 B.ajp=new A.a5("Excluir Cadastro",null,null,null,null,null,null,null,null,null)
 B.ahv=new A.A(!0,null,null,null,null,null,null,B.fy,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.ajr=new A.a5("Confirmar",null,B.ahv,null,null,null,null,null,null,null)
@@ -137099,38 +137099,38 @@ B.ajt=new A.a5("Limpar toda estat\xedstica",null,B.e8,null,null,null,null,null,n
 B.Hy=new A.a5(" \u2022 ",null,B.qh,null,null,null,null,null,null,null)
 B.aju=new A.a5("Gerar Link",null,null,null,null,null,null,null,null,null)
 B.aev=new A.A(!0,B.f,null,null,null,null,18,B.K,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ajv=new A.a5("No Quem Joga",null,B.aev,B.A,null,null,null,null,null,null)
+B.ajv=new A.a5("No Quem Joga",null,B.aev,B.z,null,null,null,null,null,null)
 B.qd=new A.A(!0,null,null,null,null,null,13,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.ajx=new A.a5("Salvar",null,B.qd,null,null,null,null,null,null,null)
 B.ajA=new A.a5("N\xe3o",null,B.eZ,null,null,null,null,null,null,null)
-B.ajB=new A.a5("Pr\xf3ximo jogo",null,B.bY,B.A,null,null,null,null,null,null)
-B.ajC=new A.a5("Faltam menos de 5 minutos. Deseja renovar agora?",null,B.qd,B.A,null,null,null,null,null,null)
+B.ajB=new A.a5("Pr\xf3ximo jogo",null,B.bY,B.z,null,null,null,null,null,null)
+B.ajC=new A.a5("Faltam menos de 5 minutos. Deseja renovar agora?",null,B.qd,B.z,null,null,null,null,null,null)
 B.qn=new A.a5("Cadastrar jogador",null,B.bZ,null,null,null,null,null,null,null)
 B.ajE=new A.a5("Link de presen\xe7a",null,null,null,null,null,null,null,null,null)
 B.ajF=new A.a5("Existem times com modalidades diferentes.",null,B.eZ,null,null,null,null,null,null,null)
-B.Hz=new A.a5("Orienta\xe7\xf5es",null,B.bY,B.A,null,null,null,null,null,null)
+B.Hz=new A.a5("Orienta\xe7\xf5es",null,B.bY,B.z,null,null,null,null,null,null)
 B.ajG=new A.a5("Enviar",null,null,null,null,null,null,null,null,null)
 B.ajH=new A.a5("Cancelar",null,B.bZ,null,null,null,null,null,null,null)
 B.ajM=new A.a5("Excluir Cadastro",null,B.lC,null,null,null,null,null,null,null)
 B.ajO=new A.a5("Pol\xedtica de Privacidade",null,null,null,null,null,null,null,null,null)
-B.HB=new A.a5("Excluir toda estat\xedstica",null,null,B.A,null,null,null,null,null,null)
+B.HB=new A.a5("Excluir toda estat\xedstica",null,null,B.z,null,null,null,null,null,null)
 B.aeU=new A.A(!0,B.h,null,null,null,null,30,B.K,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.ajP=new A.a5("+",null,B.aeU,null,null,null,null,null,null,null)
 B.HC=new A.a5("Redefinir senha",null,null,null,null,null,null,null,null,null)
-B.ajQ=new A.a5("Se voc\xea ainda n\xe3o est\xe1 cadastrado, informe seu nome.",null,B.az,B.A,null,null,null,null,null,null)
+B.ajQ=new A.a5("Se voc\xea ainda n\xe3o est\xe1 cadastrado, informe seu nome.",null,B.az,B.z,null,null,null,null,null,null)
 B.agO=new A.A(!0,null,null,null,null,null,18,B.K,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.ajR=new A.a5("Quantos jogadores por time?",null,B.agO,null,null,null,null,null,null,null)
 B.Hk=new A.A(!0,null,null,null,null,null,14,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.ajS=new A.a5("Sim",null,B.Hk,null,null,null,null,null,null,null)
 B.ajU=new A.a5("N\xe3o",null,B.Hk,null,null,null,null,null,null,null)
 B.ajZ=new A.a5("Jogadores",null,B.hd,null,null,null,null,null,null,null)
-B.ak1=new A.a5("Ao compartilhar o link pelo WhatsApp, aguarde a imagem do Quem Joga aparecer antes de enviar.",null,B.az,B.A,null,null,null,null,null,null)
+B.ak1=new A.a5("Ao compartilhar o link pelo WhatsApp, aguarde a imagem do Quem Joga aparecer antes de enviar.",null,B.az,B.z,null,null,null,null,null,null)
 B.ag4=new A.A(!0,B.h,null,null,null,null,14,null,null,null,null,null,1.4,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ak2=new A.a5("Seu nome, e-mail e senha s\xe3o utilizados apenas para identificar voc\xea como organizador e vincular os jogadores e times ao seu cadastro.\n\nO Quem Joga n\xe3o compartilha seu e-mail com terceiros nem envia mensagens promocionais.\n\nSeus dados s\xe3o utilizados para permitir seu acesso e manter sua organiza\xe7\xe3o.",null,B.ag4,B.A,null,null,null,null,null,null)
+B.ak2=new A.a5("Seu nome, e-mail e senha s\xe3o utilizados apenas para identificar voc\xea como organizador e vincular os jogadores e times ao seu cadastro.\n\nO Quem Joga n\xe3o compartilha seu e-mail com terceiros nem envia mensagens promocionais.\n\nSeus dados s\xe3o utilizados para permitir seu acesso e manter sua organiza\xe7\xe3o.",null,B.ag4,B.z,null,null,null,null,null,null)
 B.ak3=new A.a5("Distribuir goleiros",null,B.hd,null,null,null,null,null,null,null)
 B.HD=new A.a5("Ranking de Assist\xeancias",null,B.eY,null,null,null,null,null,null,null)
-B.ak4=new A.a5("N\xe3o foi poss\xedvel carregar as estat\xedsticas.",null,B.az,B.A,null,null,null,null,null,null)
-B.ak6=new A.a5("N\xe3o h\xe1 jogadores dispon\xedveis para jogo na lista de Jogadores presentes",null,null,B.A,null,null,null,null,null,null)
+B.ak4=new A.a5("N\xe3o foi poss\xedvel carregar as estat\xedsticas.",null,B.az,B.z,null,null,null,null,null,null)
+B.ak6=new A.a5("N\xe3o h\xe1 jogadores dispon\xedveis para jogo na lista de Jogadores presentes",null,null,B.z,null,null,null,null,null,null)
 B.ak7=new A.a5("Voltar",null,B.qd,null,null,null,null,null,null,null)
 B.ak8=new A.a5("Selecione um ou mais dias. Sem sele\xe7\xe3o, vale para todos.",null,B.Hq,null,null,null,null,null,null,null)
 B.HE=new A.a5("Menu",null,null,null,null,null,null,null,null,null)
@@ -138108,7 +138108,7 @@ s($,"bzK","be_",()=>A.cp("\\\\(.)",!0,!1))
 s($,"bAD","beu",()=>A.cp('[()<>@,;:"\\\\/\\[\\]?={} \\t\\x00-\\x1F\\x7F]',!0,!1))
 s($,"bAN","bez",()=>A.cp("(?:"+$.bdY().a+")*",!0,!1))
 s($,"bAr","aZt",()=>{var q=null,p="ISOSpeed"
-return A.K([11,A.a8("ProcessingSoftware",B.aE,q),254,A.a8("SubfileType",B.bH,1),255,A.a8("OldSubfileType",B.bH,1),256,A.a8("ImageWidth",B.bH,1),257,A.a8("ImageLength",B.bH,1),258,A.a8("BitsPerSample",B.aq,1),259,A.a8("Compression",B.aq,1),262,A.a8("PhotometricInterpretation",B.aq,1),263,A.a8("Thresholding",B.aq,1),264,A.a8("CellWidth",B.aq,1),265,A.a8("CellLength",B.aq,1),266,A.a8("FillOrder",B.aq,1),269,A.a8("DocumentName",B.aE,q),270,A.a8("ImageDescription",B.aE,q),271,A.a8("Make",B.aE,q),272,A.a8("Model",B.aE,q),273,A.a8("StripOffsets",B.bH,q),274,A.a8("Orientation",B.aq,1),277,A.a8("SamplesPerPixel",B.aq,1),278,A.a8("RowsPerStrip",B.bH,1),279,A.a8("StripByteCounts",B.bH,1),280,A.a8("MinSampleValue",B.aq,1),281,A.a8("MaxSampleValue",B.aq,1),282,A.a8("XResolution",B.ci,1),283,A.a8("YResolution",B.ci,1),284,A.a8("PlanarConfiguration",B.aq,1),285,A.a8("PageName",B.aE,q),286,A.a8("XPosition",B.ci,1),287,A.a8("YPosition",B.ci,1),290,A.a8("GrayResponseUnit",B.aq,1),291,A.a8("GrayResponseCurve",B.z,q),292,A.a8("T4Options",B.z,q),293,A.a8("T6Options",B.z,q),296,A.a8("ResolutionUnit",B.aq,1),297,A.a8("PageNumber",B.aq,2),300,A.a8("ColorResponseUnit",B.z,q),301,A.a8("TransferFunction",B.aq,768),305,A.a8("Software",B.aE,q),306,A.a8("DateTime",B.aE,q),315,A.a8("Artist",B.aE,q),316,A.a8("HostComputer",B.aE,q),317,A.a8("Predictor",B.aq,1),318,A.a8("WhitePoint",B.ci,2),319,A.a8("PrimaryChromaticities",B.ci,6),320,A.a8("ColorMap",B.aq,q),321,A.a8("HalftoneHints",B.aq,2),322,A.a8("TileWidth",B.bH,1),323,A.a8("TileLength",B.bH,1),324,A.a8("TileOffsets",B.bH,q),325,A.a8("TileByteCounts",B.z,q),326,A.a8("BadFaxLines",B.z,q),327,A.a8("CleanFaxData",B.z,q),328,A.a8("ConsecutiveBadFaxLines",B.z,q),332,A.a8("InkSet",B.z,q),333,A.a8("InkNames",B.z,q),334,A.a8("NumberofInks",B.z,q),336,A.a8("DotRange",B.z,q),337,A.a8("TargetPrinter",B.aE,q),338,A.a8("ExtraSamples",B.z,q),339,A.a8("SampleFormat",B.aq,1),340,A.a8("SMinSampleValue",B.z,q),341,A.a8("SMaxSampleValue",B.z,q),342,A.a8("TransferRange",B.z,q),343,A.a8("ClipPath",B.z,q),512,A.a8("JPEGProc",B.z,q),513,A.a8("JPEGInterchangeFormat",B.z,q),514,A.a8("JPEGInterchangeFormatLength",B.z,q),529,A.a8("YCbCrCoefficients",B.ci,3),530,A.a8("YCbCrSubSampling",B.aq,1),531,A.a8("YCbCrPositioning",B.aq,1),532,A.a8("ReferenceBlackWhite",B.ci,6),700,A.a8("ApplicationNotes",B.aq,1),18246,A.a8("Rating",B.aq,1),33421,A.a8("CFARepeatPatternDim",B.z,q),33422,A.a8("CFAPattern",B.z,q),33423,A.a8("BatteryLevel",B.z,q),33432,A.a8("Copyright",B.aE,q),33434,A.a8("ExposureTime",B.ci,1),33437,A.a8("FNumber",B.ci,q),33723,A.a8("IPTC-NAA",B.bH,1),34665,A.a8("ExifOffset",B.z,q),34675,A.a8("InterColorProfile",B.z,q),34850,A.a8("ExposureProgram",B.aq,1),34852,A.a8("SpectralSensitivity",B.aE,q),34853,A.a8("GPSOffset",B.z,q),34855,A.a8(p,B.bH,1),34856,A.a8("OECF",B.z,q),34864,A.a8("SensitivityType",B.aq,1),34866,A.a8("RecommendedExposureIndex",B.bH,1),34867,A.a8(p,B.bH,1),36864,A.a8("ExifVersion",B.fI,q),36867,A.a8("DateTimeOriginal",B.aE,q),36868,A.a8("DateTimeDigitized",B.aE,q),36880,A.a8("OffsetTime",B.aE,q),36881,A.a8("OffsetTimeOriginal",B.aE,q),36882,A.a8("OffsetTimeDigitized",B.aE,q),37121,A.a8("ComponentsConfiguration",B.fI,q),37122,A.a8("CompressedBitsPerPixel",B.z,q),37377,A.a8("ShutterSpeedValue",B.z,q),37378,A.a8("ApertureValue",B.z,q),37379,A.a8("BrightnessValue",B.z,q),37380,A.a8("ExposureBiasValue",B.z,q),37381,A.a8("MaxApertureValue",B.z,q),37382,A.a8("SubjectDistance",B.z,q),37383,A.a8("MeteringMode",B.z,q),37384,A.a8("LightSource",B.z,q),37385,A.a8("Flash",B.z,q),37386,A.a8("FocalLength",B.z,q),37396,A.a8("SubjectArea",B.z,q),37500,A.a8("MakerNote",B.fI,q),37510,A.a8("UserComment",B.fI,q),37520,A.a8("SubSecTime",B.z,q),37521,A.a8("SubSecTimeOriginal",B.z,q),37522,A.a8("SubSecTimeDigitized",B.z,q),40091,A.a8("XPTitle",B.z,q),40092,A.a8("XPComment",B.z,q),40093,A.a8("XPAuthor",B.z,q),40094,A.a8("XPKeywords",B.z,q),40095,A.a8("XPSubject",B.z,q),40960,A.a8("FlashPixVersion",B.z,q),40961,A.a8("ColorSpace",B.aq,1),40962,A.a8("ExifImageWidth",B.aq,1),40963,A.a8("ExifImageLength",B.aq,1),40964,A.a8("RelatedSoundFile",B.z,q),40965,A.a8("InteroperabilityOffset",B.z,q),41483,A.a8("FlashEnergy",B.z,q),41484,A.a8("SpatialFrequencyResponse",B.z,q),41486,A.a8("FocalPlaneXResolution",B.z,q),41487,A.a8("FocalPlaneYResolution",B.z,q),41488,A.a8("FocalPlaneResolutionUnit",B.z,q),41492,A.a8("SubjectLocation",B.z,q),41493,A.a8("ExposureIndex",B.z,q),41495,A.a8("SensingMethod",B.z,q),41728,A.a8("FileSource",B.z,q),41729,A.a8("SceneType",B.z,q),41730,A.a8("CVAPattern",B.z,q),41985,A.a8("CustomRendered",B.z,q),41986,A.a8("ExposureMode",B.z,q),41987,A.a8("WhiteBalance",B.z,q),41988,A.a8("DigitalZoomRatio",B.z,q),41989,A.a8("FocalLengthIn35mmFilm",B.z,q),41990,A.a8("SceneCaptureType",B.z,q),41991,A.a8("GainControl",B.z,q),41992,A.a8("Contrast",B.z,q),41993,A.a8("Saturation",B.z,q),41994,A.a8("Sharpness",B.z,q),41995,A.a8("DeviceSettingDescription",B.z,q),41996,A.a8("SubjectDistanceRange",B.z,q),42016,A.a8("ImageUniqueID",B.z,q),42032,A.a8("CameraOwnerName",B.aE,q),42033,A.a8("BodySerialNumber",B.aE,q),42034,A.a8("LensSpecification",B.z,q),42035,A.a8("LensMake",B.aE,q),42036,A.a8("LensModel",B.aE,q),42037,A.a8("LensSerialNumber",B.aE,q),42240,A.a8("Gamma",B.ci,1),50341,A.a8("PrintIM",B.z,q),59932,A.a8("Padding",B.z,q),59933,A.a8("OffsetSchema",B.z,q),65e3,A.a8("OwnerName",B.aE,q),65001,A.a8("SerialNumber",B.aE,q)],t.S,A.ay("Tu"))})
+return A.K([11,A.a8("ProcessingSoftware",B.aE,q),254,A.a8("SubfileType",B.bH,1),255,A.a8("OldSubfileType",B.bH,1),256,A.a8("ImageWidth",B.bH,1),257,A.a8("ImageLength",B.bH,1),258,A.a8("BitsPerSample",B.aq,1),259,A.a8("Compression",B.aq,1),262,A.a8("PhotometricInterpretation",B.aq,1),263,A.a8("Thresholding",B.aq,1),264,A.a8("CellWidth",B.aq,1),265,A.a8("CellLength",B.aq,1),266,A.a8("FillOrder",B.aq,1),269,A.a8("DocumentName",B.aE,q),270,A.a8("ImageDescription",B.aE,q),271,A.a8("Make",B.aE,q),272,A.a8("Model",B.aE,q),273,A.a8("StripOffsets",B.bH,q),274,A.a8("Orientation",B.aq,1),277,A.a8("SamplesPerPixel",B.aq,1),278,A.a8("RowsPerStrip",B.bH,1),279,A.a8("StripByteCounts",B.bH,1),280,A.a8("MinSampleValue",B.aq,1),281,A.a8("MaxSampleValue",B.aq,1),282,A.a8("XResolution",B.ci,1),283,A.a8("YResolution",B.ci,1),284,A.a8("PlanarConfiguration",B.aq,1),285,A.a8("PageName",B.aE,q),286,A.a8("XPosition",B.ci,1),287,A.a8("YPosition",B.ci,1),290,A.a8("GrayResponseUnit",B.aq,1),291,A.a8("GrayResponseCurve",B.A,q),292,A.a8("T4Options",B.A,q),293,A.a8("T6Options",B.A,q),296,A.a8("ResolutionUnit",B.aq,1),297,A.a8("PageNumber",B.aq,2),300,A.a8("ColorResponseUnit",B.A,q),301,A.a8("TransferFunction",B.aq,768),305,A.a8("Software",B.aE,q),306,A.a8("DateTime",B.aE,q),315,A.a8("Artist",B.aE,q),316,A.a8("HostComputer",B.aE,q),317,A.a8("Predictor",B.aq,1),318,A.a8("WhitePoint",B.ci,2),319,A.a8("PrimaryChromaticities",B.ci,6),320,A.a8("ColorMap",B.aq,q),321,A.a8("HalftoneHints",B.aq,2),322,A.a8("TileWidth",B.bH,1),323,A.a8("TileLength",B.bH,1),324,A.a8("TileOffsets",B.bH,q),325,A.a8("TileByteCounts",B.A,q),326,A.a8("BadFaxLines",B.A,q),327,A.a8("CleanFaxData",B.A,q),328,A.a8("ConsecutiveBadFaxLines",B.A,q),332,A.a8("InkSet",B.A,q),333,A.a8("InkNames",B.A,q),334,A.a8("NumberofInks",B.A,q),336,A.a8("DotRange",B.A,q),337,A.a8("TargetPrinter",B.aE,q),338,A.a8("ExtraSamples",B.A,q),339,A.a8("SampleFormat",B.aq,1),340,A.a8("SMinSampleValue",B.A,q),341,A.a8("SMaxSampleValue",B.A,q),342,A.a8("TransferRange",B.A,q),343,A.a8("ClipPath",B.A,q),512,A.a8("JPEGProc",B.A,q),513,A.a8("JPEGInterchangeFormat",B.A,q),514,A.a8("JPEGInterchangeFormatLength",B.A,q),529,A.a8("YCbCrCoefficients",B.ci,3),530,A.a8("YCbCrSubSampling",B.aq,1),531,A.a8("YCbCrPositioning",B.aq,1),532,A.a8("ReferenceBlackWhite",B.ci,6),700,A.a8("ApplicationNotes",B.aq,1),18246,A.a8("Rating",B.aq,1),33421,A.a8("CFARepeatPatternDim",B.A,q),33422,A.a8("CFAPattern",B.A,q),33423,A.a8("BatteryLevel",B.A,q),33432,A.a8("Copyright",B.aE,q),33434,A.a8("ExposureTime",B.ci,1),33437,A.a8("FNumber",B.ci,q),33723,A.a8("IPTC-NAA",B.bH,1),34665,A.a8("ExifOffset",B.A,q),34675,A.a8("InterColorProfile",B.A,q),34850,A.a8("ExposureProgram",B.aq,1),34852,A.a8("SpectralSensitivity",B.aE,q),34853,A.a8("GPSOffset",B.A,q),34855,A.a8(p,B.bH,1),34856,A.a8("OECF",B.A,q),34864,A.a8("SensitivityType",B.aq,1),34866,A.a8("RecommendedExposureIndex",B.bH,1),34867,A.a8(p,B.bH,1),36864,A.a8("ExifVersion",B.fI,q),36867,A.a8("DateTimeOriginal",B.aE,q),36868,A.a8("DateTimeDigitized",B.aE,q),36880,A.a8("OffsetTime",B.aE,q),36881,A.a8("OffsetTimeOriginal",B.aE,q),36882,A.a8("OffsetTimeDigitized",B.aE,q),37121,A.a8("ComponentsConfiguration",B.fI,q),37122,A.a8("CompressedBitsPerPixel",B.A,q),37377,A.a8("ShutterSpeedValue",B.A,q),37378,A.a8("ApertureValue",B.A,q),37379,A.a8("BrightnessValue",B.A,q),37380,A.a8("ExposureBiasValue",B.A,q),37381,A.a8("MaxApertureValue",B.A,q),37382,A.a8("SubjectDistance",B.A,q),37383,A.a8("MeteringMode",B.A,q),37384,A.a8("LightSource",B.A,q),37385,A.a8("Flash",B.A,q),37386,A.a8("FocalLength",B.A,q),37396,A.a8("SubjectArea",B.A,q),37500,A.a8("MakerNote",B.fI,q),37510,A.a8("UserComment",B.fI,q),37520,A.a8("SubSecTime",B.A,q),37521,A.a8("SubSecTimeOriginal",B.A,q),37522,A.a8("SubSecTimeDigitized",B.A,q),40091,A.a8("XPTitle",B.A,q),40092,A.a8("XPComment",B.A,q),40093,A.a8("XPAuthor",B.A,q),40094,A.a8("XPKeywords",B.A,q),40095,A.a8("XPSubject",B.A,q),40960,A.a8("FlashPixVersion",B.A,q),40961,A.a8("ColorSpace",B.aq,1),40962,A.a8("ExifImageWidth",B.aq,1),40963,A.a8("ExifImageLength",B.aq,1),40964,A.a8("RelatedSoundFile",B.A,q),40965,A.a8("InteroperabilityOffset",B.A,q),41483,A.a8("FlashEnergy",B.A,q),41484,A.a8("SpatialFrequencyResponse",B.A,q),41486,A.a8("FocalPlaneXResolution",B.A,q),41487,A.a8("FocalPlaneYResolution",B.A,q),41488,A.a8("FocalPlaneResolutionUnit",B.A,q),41492,A.a8("SubjectLocation",B.A,q),41493,A.a8("ExposureIndex",B.A,q),41495,A.a8("SensingMethod",B.A,q),41728,A.a8("FileSource",B.A,q),41729,A.a8("SceneType",B.A,q),41730,A.a8("CVAPattern",B.A,q),41985,A.a8("CustomRendered",B.A,q),41986,A.a8("ExposureMode",B.A,q),41987,A.a8("WhiteBalance",B.A,q),41988,A.a8("DigitalZoomRatio",B.A,q),41989,A.a8("FocalLengthIn35mmFilm",B.A,q),41990,A.a8("SceneCaptureType",B.A,q),41991,A.a8("GainControl",B.A,q),41992,A.a8("Contrast",B.A,q),41993,A.a8("Saturation",B.A,q),41994,A.a8("Sharpness",B.A,q),41995,A.a8("DeviceSettingDescription",B.A,q),41996,A.a8("SubjectDistanceRange",B.A,q),42016,A.a8("ImageUniqueID",B.A,q),42032,A.a8("CameraOwnerName",B.aE,q),42033,A.a8("BodySerialNumber",B.aE,q),42034,A.a8("LensSpecification",B.A,q),42035,A.a8("LensMake",B.aE,q),42036,A.a8("LensModel",B.aE,q),42037,A.a8("LensSerialNumber",B.aE,q),42240,A.a8("Gamma",B.ci,1),50341,A.a8("PrintIM",B.A,q),59932,A.a8("Padding",B.A,q),59933,A.a8("OffsetSchema",B.A,q),65e3,A.a8("OwnerName",B.aE,q),65001,A.a8("SerialNumber",B.aE,q)],t.S,A.ay("Tu"))})
 s($,"bvC","aaQ",()=>A.bjn(A.b([0,1,8,16,9,2,3,10,17,24,32,25,18,11,4,5,12,19,26,33,40,48,41,34,27,20,13,6,7,14,21,28,35,42,49,56,57,50,43,36,29,22,15,23,30,37,44,51,58,59,52,45,38,31,39,46,53,60,61,54,47,55,62,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63,63],t.t)))
 r($,"bxH","aaZ",()=>A.Aa(511))
 r($,"bxI","aZl",()=>A.Aa(511))
